@@ -1,0 +1,13 @@
+flowchart TD
+ A[GitHub source change] --> B[Jenkins checkout and validation]
+ B --> C[Docker image build]
+ C --> D[Staging container :5001]
+ D --> S[(Staging SQLite volume)]
+ D --> E[Selenium browser tests]
+ E -->|Fail| F[Block production deployment]
+ E -->|Pass| G[Production container :5000]
+ G --> P[(Production SQLite volume)]
+ G --> H[Version and health check]
+ H -->|Fail| I[Restore previous compatible image]
+ I --> P
+ H -->|Pass| J[Monitor health and resources]

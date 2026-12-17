@@ -1,0 +1,35 @@
+STUDENT ACADEMIC PORTAL - ONE-CLICK WINDOWS DEMO KIT (BCSDL506)
+Akshay Kumar M S / Darshan Nagesh / Dhanush A Kumar
+Faculty: Dr. Divya C D | VVCE Mysuru
+==============================================================
+Extract ALL files first to a new location (e.g. C:\StudentPortal).
+Open the Demo folder. Every numbered folder contains its own batch launchers
+and a small DEMO.txt (or setup file). Do not run from inside the ZIP.
+
+ORDER FOR A SHORT PRESENTATION:
+  01_PORTAL       RUN_PORTAL_LOCAL.bat -> admin/student features (port 5090)
+  02_GIT_GITHUB   RUN_GIT_DEMO.bat -> real local commits
+  03_DOCKER       RUN_DOCKER_DEMO.bat -> actual staging 5001 / production 5000
+  04_SELENIUM     SHOW_LAST_PASS.bat -> saved result, NO live Selenium needed
+                  RUN_SELENIUM_LIVE.bat -> optional one-click live run
+  05_JENKINS      START_OR_OPEN_JENKINS.bat -> integrated pipeline (once configured)
+  06_QUALITY_GATE SHOW_LAST_GATE_RESULTS.bat or RUN_FAILURE_GATE_LIVE.bat
+  07_ROLLBACK     RUN_DOCKER_ROLLBACK.bat -> deliberate failure/restore
+  08_MONITORING   RUN_MONITORING.bat -> health/stats/logs
+  09_STOP         stop the portal/Docker/Jenkins separately; data retained.
+
+First use: install Python 3.12 (py launcher), Chrome, Git, Docker Desktop,
+Java 21; run 00_SETUP/SETUP_PYTHON.bat once. Tools are required only for their
+respective demos. First execution may need internet for downloads.
+Use the saved Selenium HTML as historical evidence: it never reruns Selenium.
+Refresh it with the live launcher when required. The live launcher runs against
+its own temporary staging, never against production. For a complete CI/CD
+demo, configure the GitHub SCM pipeline once in Jenkins using 05_JENKINS.
+All original portal source files, tests and Jenkins/Docker scripts are retained.
+Default sample logins: admin/admin123, student/demo123 (fresh databases).
+
+BUNDLED EVIDENCE: 12/12 actual browser scenarios passed in Linux, and the
+intentional failure gate produced the expected single failure (11/12). All
+10 Python database/Flask checks passed. Open the saved reports directly, no live
+Selenium required. Full Windows/Docker/Jenkins launchers have not been executed
+in this Linux environment; first-time tool and SCM setup is still required.

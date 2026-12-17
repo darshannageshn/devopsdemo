@@ -1,0 +1,7 @@
+Start Docker Desktop first (Linux containers). Double-click RUN_DOCKER_DEMO.bat.
+If staging + production are already up and healthy, the script reuses them.
+Otherwise it builds the original Dockerfile and starts both persistent containers.
+Show actual docker ps, volumes, staging :5001 and production :5000.
+SHOW_CONTAINERS_AND_VOLUMES.bat also starts them if necessary.
+Admin: admin / admin123; student: student / demo123 on fresh database volumes.
+Do not delete the volumes. No Selenium or Jenkins is necessary.

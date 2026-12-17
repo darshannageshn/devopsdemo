@@ -1,0 +1,38 @@
+Saved local Git demonstration from the Linux verification environment. No remote push.
+
+> git init -b main
+Initialized empty Git repository in /workspace/scratch/abbb50aa3cd5/portal_demo/data/git-demo/run-1rmxprp_/.git/
+> git config user.name Student Portal Demo
+> git config user.email demo@example.invalid
+> git add .
+> git commit -m Initial Student Academic Portal
+[main (root-commit) df5ecfa] Initial Student Academic Portal
+ 14 files changed, 417 insertions(+)
+ create mode 100644 Dockerfile
+ create mode 100644 Jenkinsfile
+ create mode 100644 app/app.py
+ create mode 100644 app/static/style.css
+ create mode 100644 app/store.py
+ create mode 100644 app/templates/admin.html
+ create mode 100644 app/templates/base.html
+ create mode 100644 app/templates/dashboard.html
+ create mode 100644 app/templates/delete.html
+ create mode 100644 app/templates/error.html
+ create mode 100644 app/templates/index.html
+ create mode 100644 app/templates/login.html
+ create mode 100644 app/templates/student_form.html
+ create mode 100644 requirements.txt
+> git add release-note.txt
+> git diff --cached --stat
+ release-note.txt | 1 +
+ 1 file changed, 1 insertion(+)
+> git commit -m Add release note for CI pipeline
+[main 9392eaa] Add release note for CI pipeline
+ 1 file changed, 1 insertion(+)
+ create mode 100644 release-note.txt
+> git log --oneline -2
+9392eaa Add release note for CI pipeline
+df5ecfa Initial Student Academic Portal
+> git status --short
+Real local Git commits created at: /workspace/scratch/abbb50aa3cd5/portal_demo/data/git-demo/run-1rmxprp_ 
+No GitHub push was performed. See GITHUB_SETUP.txt for the authorized remote setup.

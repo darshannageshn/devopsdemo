@@ -1,0 +1,15 @@
+RUN_GIT_DEMO.bat performs actual Git init, add, commit, diff, second commit and log.
+It makes a new local demonstration repository under data/git-demo per run.
+It does NOT push or modify your own repository.
+For actual GitHub + Jenkins SCM integration:
+1. Open GitHub (OPEN_GITHUB.bat), create a private EMPTY repository.
+2. In File Explorer open the extracted project's ROOT folder. Open PowerShell there.
+3. git init -b main
+   git add .
+   git commit -m "Student Academic Portal CI CD"
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+   git push -u origin main
+   (If this project already has a repo, check git status and git remote -v first;
+   do not overwrite an existing remote. Configure your own Git identity if needed.)
+4. Authenticate via Git Credential Manager. Never enter or commit tokens into source.
+5. Copy the repository URL to Jenkins Pipeline from SCM. See 05_JENKINS.

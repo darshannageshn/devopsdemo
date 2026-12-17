@@ -1,0 +1,13 @@
+FAST DEMO: double-click SHOW_LAST_PASS.bat to show the latest successful saved
+browser results and screenshots. It never executes Selenium or starts a server.
+SHOW_LAST_RESULTS.bat shows the most recent run (including failures).
+LIVE DEMO: RUN_SELENIUM_LIVE.bat starts its own isolated temporary staging
+server automatically, launches visible Chrome, executes all 12 scenarios, stores
+JSON, console output and screenshots, stops the temporary server and opens HTML.
+RUN_SELENIUM_HEADLESS.bat does the same without visible Chrome.
+No production data changes, no Docker or Jenkins required. First use requires
+Python 3.12, Chrome and internet for Selenium Manager's matching driver.
+Browser setup failures are reported, not recorded as passing tests.
+RUN_APP_AND_DATABASE_TESTS.bat checks data persistence, roles, CSRF, inputs and CRUD.
+The browser snapshots/HTML are actual artifacts from the particular run. The
+saved viewer labels them as historical; they are not a claim of a current run.

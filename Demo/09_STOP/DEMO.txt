@@ -1,0 +1,3 @@
+STOP_DOCKER_PORTAL.bat removes the two project containers only, keeps volumes.
+STOP_PROJECT_JENKINS.bat stops this project's dedicated Jenkins only; it refuses
+to stop an unrelated Jenkins. Close local Python portal window or Ctrl+C.

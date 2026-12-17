@@ -1,0 +1,9 @@
+RUN_FAILURE_GATE_LIVE.bat: actual standalone Selenium suite deliberately checks
+a wrong version. Exactly 1 of 12 should fail; the script then reports the quality
+gate blocked production. It does NOT touch the real production deployment.
+SHOW_LAST_GATE_RESULTS.bat: opens the saved outcome with no new test execution.
+Integrated Jenkins version: OPEN_JENKINS_FAILURE_GATE.bat opens Jenkins.
+In the configured pipeline choose Build with Parameters:
+DEMO_FORCE_SELENIUM_FAILURE=true, DEMO_FORCE_PRODUCTION_FAILURE=false.
+Show failed Stage 5 (Selenium) and skipped production stages.
+Then reset both flags for subsequent normal builds.

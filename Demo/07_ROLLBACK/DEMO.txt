@@ -1,0 +1,9 @@
+RUN_DOCKER_ROLLBACK.bat: requires Docker Desktop; do not run during a Jenkins build.
+Type ROLLBACK at the prompt. The actual Docker deployment script deliberately
+deploys a candidate with a version mismatch, verifies it fails, restores the
+previous immutable image and version, and checks real health. Persistent
+volumes are kept. It may cause temporary interruption; use fictional demo data.
+Integrated Jenkins: OPEN_JENKINS_ROLLBACK.bat opens Jenkins.
+Build with Parameters: DEMO_FORCE_SELENIUM_FAILURE=false,
+DEMO_FORCE_PRODUCTION_FAILURE=true. Stage 7 should fail after restoring the old
+production release. Reset both flags afterwards.

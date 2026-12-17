@@ -1,0 +1,9 @@
+Double-click RUN_PORTAL_LOCAL.bat; it opens http://127.0.0.1:5090.
+This is a standalone Python server, NOT the Docker production deployment.
+Admin: admin / admin123 | Student: student / demo123
+Admin: add student, search by USN, edit attendance/marks, delete.
+Use DEMO004 and student4 / demo1234, name Demo Student Four, CSE,
+semester 5, attendance 80, marks 75, email student4@example.edu.
+Sign out, log in as student4, show own marks and /admin forbidden.
+Close the command window or Ctrl+C to stop. Data persists in data/manual-demo.
+To show deployment stages instead, run 03_DOCKER.

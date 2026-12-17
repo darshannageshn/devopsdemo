@@ -1,0 +1,4 @@
+RUN_MONITORING.bat checks the real running Docker portal and starts it if needed.
+Shows container running state, Docker health, endpoint health, CPU/memory and
+recent logs; saves actual monitoring output under data/monitoring.
+Integrated Jenkins also runs monitoring at its last stage.

@@ -1,0 +1,18 @@
+AKSHAY STUDENT ACADEMIC PORTAL v2 — Windows dependencies
+
+Required for website: Docker Desktop (Linux containers / WSL 2), PowerShell.
+https://docs.docker.com/desktop/setup/install/windows-install/
+For startup with test dependencies: Python 3.12 x64 and py launcher.
+https://www.python.org/downloads/windows/
+For Selenium: Chrome and internet for first browser driver download.
+https://www.google.com/chrome/
+For integrated pipeline: Git for Windows, Java 21, Jenkins WAR 2.580.3 (original
+project version; verify official hash), GitHub authorized repository access.
+https://git-scm.com/download/win
+https://adoptium.net/
+https://get.jenkins.io/war-stable/2.580.3/
+https://www.jenkins.io/doc/administration/requirements/java/
+
+No SQLite installer is needed: Python includes sqlite3. Flask and Selenium
+are installed by start.ps1. Use -SkipTests only for launching the website.
+The pipeline setup and demo instructions are in README.md and START_HERE.txt.

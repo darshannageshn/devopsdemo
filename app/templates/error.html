@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="panel form-panel"><p class="eyebrow">HTTP {{ error.code }}</p><h1>{{ error.name }}</h1><p>{{ error.description }}</p><a class="button" href="{{ url_for('home') }}">Return home</a></section>{% endblock %}

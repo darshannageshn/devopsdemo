@@ -1,0 +1,17 @@
+START_OR_OPEN_JENKINS.bat opens a currently running Jenkins at localhost:8080,
+or starts the project's Jenkins WAR from .tools/jenkins.war.
+First-time setup (needed once; not every demo):
+- Install Java 21, Git for Windows, Python 3.12, Chrome, Docker Desktop.
+- Download the official Jenkins WAR; verify its checksum; save it as .tools/jenkins.war.
+  Alternatively use your existing Jenkins installation, started on port 8080.
+- Unlock your Jenkins and install suggested plugins, Git, Pipeline and PowerShell steps.
+- Push the root project to your authorized GitHub repo (02_GIT_GITHUB).
+- New Item > Pipeline > Pipeline script from SCM > Git.
+- Repository URL: your GitHub repository; select your authorized Jenkins credentials.
+- Branch */main; script path Jenkinsfile; save. Ensure Windows agent has Docker,
+  Git, Python, Chrome and PowerShell. The Jenkinsfile is already included.
+- Run Build Now/Build with Parameters. Both failure parameters FALSE for normal run.
+- Show actual eight stage logs: checkout, validate, build, staging, Selenium,
+  production, health verification, monitoring. Selenium artifacts archived by Jenkins.
+Until that one-time Jenkins job/credential setup is complete the batch can only
+open/start Jenkins, not run your private pipeline. No credentials are bundled.

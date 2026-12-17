@@ -1,0 +1,22 @@
+Saved actual Python database and Flask test results from Linux verification.
+
+test_crud_search_and_persistence (test_store.StoreTest.test_crud_search_and_persistence) ... ok
+test_duplicate_and_database_bounds (test_store.StoreTest.test_duplicate_and_database_bounds) ... ok
+test_no_reseed_and_admin_not_deletable (test_store.StoreTest.test_no_reseed_and_admin_not_deletable) ... ok
+test_password_change_and_environment_isolation (test_store.StoreTest.test_password_change_and_environment_isolation) ... ok
+test_seeds_hash_and_roles (test_store.StoreTest.test_seeds_hash_and_roles) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.183s
+
+OK
+test_admin_crud_and_student_isolation (test_app.PortalTest.test_admin_crud_and_student_isolation) ... ok
+test_auth_role_and_csrf (test_app.PortalTest.test_auth_role_and_csrf) ... ok
+test_health_and_headers (test_app.PortalTest.test_health_and_headers) ... ok
+test_persistence_and_xss (test_app.PortalTest.test_persistence_and_xss) ... ok
+test_validation_and_duplicate (test_app.PortalTest.test_validation_and_duplicate) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.948s
+
+OK

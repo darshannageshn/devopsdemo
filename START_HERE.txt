@@ -1,0 +1,58 @@
+STUDENT ACADEMIC PORTAL - TEAM EDITION
+======================================
+Windows classroom demonstration | Git/GitHub + Jenkins + Docker + Selenium
+Team: Akshay Kumar M S, Darshan Nagesh, Dhanush A Kumar
+The interface hides the release version; /health retains it for Jenkins.
+Existing v2 Docker volumes are reused. Do not delete volumes.
+
+1. Extract this ZIP into a NEW folder (e.g. C:\AkshayPortal). Do not overwrite the old folder.
+2. Start Docker Desktop. Open the extracted folder containing start.ps1.
+3. Type powershell into File Explorer's address bar and press Enter.
+4. Run these commands:
+   Set-ExecutionPolicy -Scope Process Bypass
+   .\start.ps1 -Open
+   OR double-click RUN_PORTAL.bat (same setup).
+   If you only need the website, .\start.ps1 -Open -SkipTests skips local Python dependencies.
+   If Python 3.12 is absent, install it using py install 3.12 or python.org.
+   Keep internet available for the first Docker build and dependency downloads.
+
+PRODUCTION: http://127.0.0.1:5000
+STAGING:    http://127.0.0.1:5001
+HEALTH:     http://127.0.0.1:5000/health
+
+ADMIN LOGIN: click Admin login on the homepage
+Username: admin
+Password: admin123
+
+STUDENT LOGIN: click Student login
+Username: student    Password: demo123    Name: Akshay (demo USN DEMO001)
+Username: student2   Password: demo123    Name: Demo Student Two
+Username: student3   Password: demo123    Name: Demo Student Three
+Default accounts are created only on a fresh database. All sample academic values
+and USNs are fictional; Akshay's actual USN/marks were not supplied.
+
+LIVE DEMO (use production for manual demo; staging for automated tests):
+1. Log in as admin, click Add student, enter example values:
+   Name: Demo Student Four | USN: DEMO004 | Username: student4
+   Email: student4@example.edu | Course: CSE | Password: demo1234
+   Semester: 5 | Attendance: 80 | Marks: 75. Click Create student.
+2. Search for DEMO004. Edit attendance to 95 and marks to 89. Save.
+3. Sign out, log in as student4 / demo1234. Show the updated academic profile.
+4. Open /admin while signed in as a student: Forbidden (403).
+5. Sign out, log in as admin, search DEMO004 and delete (confirm). Login as
+   student4 now fails. For persistence demonstration, restart the portal BEFORE deleting.
+6. Run Selenium in PowerShell:
+   $env:TEST_BASE_URL='http://127.0.0.1:5001'
+   $env:EXPECTED_VERSION='2.0.0'
+   $env:HEADLESS='0'
+   .\.venv\Scripts\python.exe tests\test_portal.py
+   Expected: SELENIUM SUMMARY: 12/12 passed. Actual results saved in Evidence.
+   Keep the seeded staging student account intact for this test.
+7. See README.md for Jenkins setup and ONE integrated pipeline demonstration.
+8. Stop containers without deleting student data: .\stop.ps1
+
+IMPORTANT: startup replaces the old project containers with the same names.
+The new v2 databases are kept in separate Docker named volumes. Staging and
+production do not share records. Do not delete these volumes if you need records.
+This is a local demo using default passwords, not an internet-ready college system.
+Docker and Jenkins require additional verification on your Windows PC.

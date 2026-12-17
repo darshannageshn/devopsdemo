@@ -1,0 +1,7 @@
+Run SETUP_PYTHON.bat once if you want the live Python or Selenium demos.
+Requires Python 3.12 with the py launcher. Installs Flask and Selenium in .venv.
+Chrome is needed for live Selenium (driver automatically obtained by Selenium Manager).
+Keep internet for initial installation / Chrome driver download. No Docker, Java or Jenkins
+is required for the independent local portal or Selenium.
+Saved HTML reports open without Python, Selenium or ChromeDriver.
+Docker Desktop, Git for Windows and Java 21 are required for the respective full-stack demos.

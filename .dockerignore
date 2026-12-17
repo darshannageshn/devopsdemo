@@ -1,0 +1,15 @@
+.git
+.gitignore
+.venv
+venv
+.jenkins-home
+.tools
+work
+Evidence
+outputs
+__pycache__
+*.pyc
+.env
+legacy-v1
+data
+Demo
